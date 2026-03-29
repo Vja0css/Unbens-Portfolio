@@ -1,0 +1,102 @@
+
+.home {
+   width: auto; 
+   height: 650px;
+   background-image: url(/Medeo_portfolio/Rectangle2-1.png);
+   background-size: auto;
+   background-position: center;
+   background-repeat: no-repeat;
+   display: flex;
+}
+
+.home_info {
+    height: 650px;
+    width: 578px;
+    background-color: rgba(0, 0, 0, 0);
+    margin: 0 auto;
+}
+
+h1 {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 73px;
+}
+
+.home_p {
+    padding:  0 10px 0 10px;
+    color: white;
+    padding-top: 28px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.bu_contener {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.home_info button {
+    border: none;
+    width: 451px;
+    height: 87px;
+    background-color: rgba(118, 57, 75, 1);
+    color: white;
+    font-size: 36px;
+    margin: 0 auto;
+    margin-top: 100px;
+}
+ 
+
+.work_1 {
+    width: 1174px;
+    height: 285px;
+    background-color:rgba(118, 57, 75, 1) ;
+    color: white;
+    display: flex;
+    margin: 0 auto;
+    margin-top: 85px;
+}
+
+.info_work_1 {
+    margin: 0 auto;
+}
+
+.work_1 h3 {
+    font-size: 36px;
+    font-weight: 100;
+    padding-top: 21px;
+    padding-bottom: 14px;
+    text-align: center;
+}
+
+.img_work_1 {
+    background-color: white;
+    padding: 5px;
+}
+
+.img_work_1 img {
+    width: 270px;
+    height: 270px;
+}
+
+.Portfolio button {
+    margin: 0 auto;
+    display: flex;
+    margin-top: 85px;
+    border: none;
+    border-radius: 0px;
+    padding: 10px 20px 10px 20px;
+    text-align: center;
+    background-color: rgba(118, 57, 75, 1);
+    color: white;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+}

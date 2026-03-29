@@ -1,0 +1,20 @@
+nav {
+    margin: 0 auto;
+    height: 88px;
+    display: flex;
+}
+
+nav ul {
+    display: flex;
+    width: 519px;
+    height: 26px;
+    margin: auto;
+
+}
+
+nav ul a {
+    margin: 0 auto;
+    text-decoration: none;
+    color: white;
+    list-style: none;
+}
